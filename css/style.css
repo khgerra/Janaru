@@ -1,0 +1,122 @@
+/* ====== Общие стили ====== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Контейнер */
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Заголовки */
+h1, h2, h3 {
+    color: #0a3d2f; /* фирменный зелёный */
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* ====== Стили для index.php ====== */
+.client-form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+select {
+    padding: 10px 15px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+}
+
+select:focus {
+    border-color: #0a3d2f;
+    box-shadow: 0 0 6px rgba(10, 61, 47, 0.4);
+}
+
+button {
+    background: #0a3d2f;
+    color: #fff;
+    font-size: 15px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0f5743;
+}
+
+/* ====== Таблица для analyze.php ====== */
+.table-container {
+    margin-top: 20px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+table thead {
+    background: #0a3d2f;
+    color: #fff;
+    text-align: left;
+    font-size: 16px;
+}
+
+table th, table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #eaeaea;
+}
+
+table tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+table tr:hover {
+    background: #eaf3ef;
+}
+
+/* ====== Карточки (если нужно красиво выводить статистику) ====== */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #0a3d2f;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
